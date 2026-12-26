@@ -1,0 +1,11 @@
+{
+  "results": [
+    {
+      "packages": [
+        { "package": { "name": "com.formdev:flatlaf", "version": "0.44", "ecosystem": "Maven" } },
+        { "package": { "name": "com.toedter:jcalendar", "version": "1.4", "ecosystem": "Maven" } },
+        { "package": { "name": "com.mysql:mysql-connector-j", "version": "8.4.0", "ecosystem": "Maven" } }
+      ]
+    }
+  ]
+}

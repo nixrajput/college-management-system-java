@@ -23,21 +23,36 @@ A Desktop Application for managing a `college` data. It's developed using `Java`
 <img src="/screenshots/5.png" align="center" alt="img" />
 
 
+## Run
+
+You need JDK 11 or newer, a MySQL server, and Apache Ant or NetBeans.
+
+1. Create a MySQL database with the tables of the picture under [DB Structure](#db-structure). This repo has no SQL script for them.
+2. Write your database name, user and password into `src/repository/DBConnection.java`. The app connects to `localhost:3306`.
+3. Build and start the app:
+
+   ```bash
+   ant jar
+   java -jar dist/CollegeManagementSystem.jar
+   ```
+
+The build and the connection were tested in December 2026 with JDK 17 and MySQL 8.4. The screens were not tested then.
+
+## Contributing
+
+Contributions are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) lists the checks that a PR has to pass. Bugs and ideas go to [Issues](https://github.com/nixrajput/college-management-system-java/issues). Vulnerabilities follow the [security policy](https://github.com/nixrajput/.github/blob/main/SECURITY.md).
+
+## License
+
+Licensed under the BSD 3-Clause license. See [LICENSE](LICENSE).
+
 ## Connect With Me
 
-[<img align="left" alt="nixrajput | GitHub" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/github-brands.svg" />][website]
-
-[<img align="left" alt="nixrajput | Facebook" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/facebook-brands.svg" />][facebook]
-
-[<img align="left" alt="nixrajput | Twitter" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/twitter-brands.svg" />][twitter]
-
-[<img align="left" alt="nixrajput | LinkedIn" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/linkedin-in-brands.svg" />][linkedin]
-
-[<img align="left" alt="nixrajput | Instagram" width="24px" src="https://raw.githubusercontent.com/nixrajput/nixlab-files/master/images/icons/instagram-brands.svg" />][instagram]
+[Website][website] | [GitHub][github] | [Facebook][facebook] | [Twitter][twitter] | [LinkedIn][linkedin] | [Instagram][instagram]
 
 [github]: https://github.com/nixrajput
 [website]: https://nixlab.co.in
 [facebook]: https://facebook.com/nixrajput07
-[twitter]: https://facebook.com/nixrajput07
+[twitter]: https://twitter.com/nixrajput07
 [instagram]: https://instagram.com/nixrajput
 [linkedin]: https://linkedin.com/in/nixrajput
